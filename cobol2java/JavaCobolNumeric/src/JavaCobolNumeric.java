@@ -5,7 +5,7 @@ public class JavaCobolNumeric {
 	public static void main(String[] args) {
 		if (args.length < 3) {
 			System.out.println("usage :  JavaCobolNumeric Operate Numeric1 Numeric2");
-			System.out.println("operate = ADD|SUB|MUL|DIV");
+			System.out.println("operate = ADD|SUB|MUL|DIV|POW");
 			
 		} else {
 			CbNumeric numericA = new CbNumeric();
@@ -28,6 +28,9 @@ public class JavaCobolNumeric {
 				CbNumeric.DivideResult divResult = CbNumeric.divide(numericA, numericB);
 				System.out.println("remainder = " + divResult.remainder.save());
 				result = divResult.quotient;
+				break;
+			case "POW":
+				result = CbNumeric.power(numericA, numericB);
 				break;
 			}
 			System.out.println("result = " + result.save());
