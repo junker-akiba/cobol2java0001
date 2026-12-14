@@ -32,10 +32,15 @@ result = -1524157652.79684
 #java -jar JavaCobolNumeric.jar DIV 123456.78 2345.678  
 remainder = 6172.88  
 result = 50  
+#java -jar JavaCobolNumeric.jar POW 15 3  
+result = 3375  
 
 開発環境  
   JavaはEclipse、COBOLはVsCodeからGnuCobolを使用。  
   Ubuntu26.04の上で環境構築、動作確認。  
+
+更新  
+  ・べき乗を追加。
 
 課題  
   COBOLの端数処理に対応する予定。  
