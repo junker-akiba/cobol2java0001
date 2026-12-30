@@ -5,12 +5,15 @@ COBOLの数値計算をJAVAに移植(誤差が出ない金額計算)
   四則演算ライブラリを作成。  
   ・CbInteger:正の整数に対応(減算では補数表現)  
   ・CbNumeric:符号および小数に対応  
+  ・CbFormat:JAVA変数に割り当てるCOBOL形式(PIC)の編集情報  
+  ・CbString:JAVA文字列をCOBOL形式(PIC)の編集出力に対応  
 
 テストプログラム  
 ・JavaCobolInteger:COBOL計算処理を移植したJavaプログラム(整数のみ)  
 ・JavaCobolNumeric:COBOL計算処理を移植したJavaプログラム(小数対応)  
 ・JavaInt:通常の計算結果を表示するJavaプログラム  
 ・CobolNumeric:通常の計算結果を表示するCOBOLプログラム  
+・JavaCobolDisplay:JAVA変数をCOBOL形式(PIC)に編集出力(DISPLAY)する  
 
 実行結果  
 #java -jar JavaCobolInteger.jar ADD 1234 9999  
@@ -40,7 +43,10 @@ result = 3375
   Ubuntu26.04の上で環境構築、動作確認。  
 
 更新  
-  ・べき乗を追加。
+  ・COBOL形式(PIC)の編集出力に対応  
+
+更新(v1.02_alpha)  
+  ・べき乗を追加。  
 
 課題  
   COBOLの端数処理に対応する予定。  
